@@ -1,0 +1,124 @@
+:root,
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --bt-bg: #0c1012;
+  --bt-paper: #161c1e;
+  --bt-surface: #12181a;
+  --bt-elevated: #1c2427;
+  --bt-ink: #f2f4f5;
+  --bt-ink-2: #c5cbce;
+  --bt-ink-muted: #b0b8bb;
+  --bt-overlay-faint: rgba(255, 255, 255, 0.04);
+  --bt-overlay: rgba(255, 255, 255, 0.08);
+  --bt-overlay-strong: rgba(255, 255, 255, 0.14);
+  --bt-hairline: rgba(255, 255, 255, 0.12);
+  --bt-glow: rgba(33, 160, 206, 0.12);
+  --bt-glow-strong: rgba(33, 160, 206, 0.22);
+  --bt-line: rgba(33, 160, 206, 0.28);
+  --bt-halo: 0 0 22px rgba(33, 160, 206, 0.28);
+  --bt-halo-strong: 0 0 28px rgba(33, 160, 206, 0.4);
+  --bt-scrim: rgba(0, 0, 0, 0.55);
+  --bt-fade: rgba(12, 16, 18, 0.55);
+  --bt-fade-mid: rgba(12, 16, 18, 0.18);
+  --bt-fade-solid: #0c1012;
+  --bt-nav: rgba(12, 16, 18, 0.82);
+  --bt-panel: #12181a;
+  --bt-sidebar: #10161a;
+  --bt-danger: #f87171;
+  --bt-danger-soft: rgba(248, 113, 113, 0.12);
+  --bt-success: #4ade80;
+  --bt-answer-success-bg: rgba(74, 222, 128, 0.08);
+  --bt-answer-info: #78c9e8;
+  --bt-answer-info-bg: rgba(33, 160, 206, 0.09);
+  --bt-answer-warning: #f4c76b;
+  --bt-answer-warning-bg: rgba(244, 199, 107, 0.08);
+  --bt-shadow: 0 18px 50px rgba(6, 10, 12, 0.55);
+  --bt-shadow-menu: 0 24px 60px rgba(0, 0, 0, 0.5);
+  --bt-inset: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  /* Solid surface: depth from tone and a soft drop shadow. The accent appears on focus only. */
+  --bt-composer-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 14px 36px rgba(6, 10, 12, 0.45);
+  --bt-composer-shadow-mid: var(--bt-composer-shadow);
+  --bt-composer-shadow-focus: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 0 1px rgba(91, 185, 222, 0.6),
+    0 0 0 5px rgba(33, 160, 206, 0.14), 0 14px 36px rgba(6, 10, 12, 0.45);
+  --bt-wash-1: rgba(33, 160, 206, 0.18);
+  --bt-wash-2: rgba(33, 160, 206, 0.08);
+  --bt-wash-3: rgba(33, 160, 206, 0.05);
+  --bt-grain: 0.045;
+  --bt-mark-hi: #4db3dc;
+  --bt-mark-mid: #21a0ce;
+  --bt-mark-lo: #187896;
+  --bt-mark-cast: #0a2a32;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+  --bt-bg: #f3f7f8;
+  --bt-paper: #ffffff;
+  --bt-surface: #e7eef0;
+  --bt-elevated: #ffffff;
+  --bt-ink: #122024;
+  --bt-ink-2: #3d5157;
+  --bt-ink-muted: #5a6e74;
+  --bt-overlay-faint: rgba(18, 32, 36, 0.035);
+  --bt-overlay: rgba(18, 32, 36, 0.06);
+  --bt-overlay-strong: rgba(18, 32, 36, 0.1);
+  --bt-hairline: rgba(18, 32, 36, 0.1);
+  --bt-glow: rgba(33, 160, 206, 0.1);
+  --bt-glow-strong: rgba(33, 160, 206, 0.16);
+  --bt-line: rgba(33, 160, 206, 0.32);
+  --bt-halo: none;
+  --bt-halo-strong: none;
+  --bt-scrim: rgba(18, 32, 36, 0.38);
+  --bt-fade: rgba(243, 247, 248, 0.78);
+  --bt-fade-mid: rgba(243, 247, 248, 0.28);
+  --bt-fade-solid: #f3f7f8;
+  --bt-nav: rgba(255, 255, 255, 0.9);
+  --bt-panel: #ffffff;
+  --bt-sidebar: #eef4f5;
+  --bt-danger: #c24141;
+  --bt-danger-soft: rgba(194, 65, 65, 0.1);
+  --bt-success: #15803d;
+  --bt-answer-success-bg: rgba(21, 128, 61, 0.07);
+  --bt-answer-info: #146b8a;
+  --bt-answer-info-bg: rgba(20, 107, 138, 0.06);
+  --bt-answer-warning: #855b0b;
+  --bt-answer-warning-bg: rgba(133, 91, 11, 0.07);
+  --bt-shadow: 0 14px 36px rgba(18, 48, 52, 0.08);
+  --bt-shadow-menu: 0 18px 44px rgba(18, 48, 52, 0.12);
+  --bt-inset: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --bt-composer-shadow: 0 1px 2px rgba(18, 48, 52, 0.05), 0 14px 36px rgba(18, 48, 52, 0.07);
+  --bt-composer-shadow-mid: var(--bt-composer-shadow);
+  --bt-composer-shadow-focus: 0 0 0 1px rgba(33, 160, 206, 0.55), 0 0 0 5px rgba(33, 160, 206, 0.14),
+    0 14px 36px rgba(18, 48, 52, 0.08);
+  --bt-wash-1: rgba(33, 160, 206, 0.12);
+  --bt-wash-2: rgba(33, 160, 206, 0.06);
+  --bt-wash-3: rgba(33, 160, 206, 0.04);
+  --bt-grain: 0.028;
+  --bt-mark-hi: #21a0ce;
+  --bt-mark-mid: #1b87ae;
+  --bt-mark-lo: #187896;
+  --bt-mark-cast: #c5d6d9;
+}
+
+html,
+body {
+  background-color: var(--bt-bg);
+  color: var(--bt-ink);
+}
+
+::selection {
+  background: var(--bt-glow-strong);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.18s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.01ms;
+  }
+}

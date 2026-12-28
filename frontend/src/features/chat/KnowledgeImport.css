@@ -1,0 +1,11 @@
+.kb-import{font-size:13px;border:1px solid var(--bt-hairline,#8495a546);border-radius:12px;padding:12px;line-height:1.5;margin:10px 0;overflow-wrap:anywhere}
+.kb-import summary{cursor:pointer;font-weight:600}
+.kb-import p{margin:8px 0;opacity:.85}
+.kb-import button,.kb-import input:not([type=checkbox]),.kb-import select{font:inherit;color:inherit;background:transparent;border:1px solid #8495a570;border-radius:8px;padding:7px 10px;max-width:100%;margin:4px 5px 4px 0}
+.kb-import button{cursor:pointer}
+.kb-import button:hover,.kb-import button:focus-visible{background:#1ca8ce20;border-color:#1ca8ce}
+.kb-import form{display:flex;flex-wrap:wrap}
+.kb-import form input{flex:1 1 190px;min-width:0}
+.kb-preview{max-height:180px;overflow:auto}
+.kb-preview label{display:flex;align-items:baseline;gap:8px;padding:4px 0}
+.kb-import [role=status]{margin-top:6px}
